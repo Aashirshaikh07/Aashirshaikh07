@@ -8,4 +8,4 @@ I build full-stack applications with Java, Spring Boot, and React. My featured p
 
 In a Razorpay Test Mode run, I blocked browser payment verification to see whether checkout could recover. The payment service reconciled the signed webhook, and the order still reached **Confirmed**.
 
-[Explore the architecture and storefront preview](https://github.com/Aashirshaikh07/event-driven-ecommerce-architecture)
+[View live portfolio](https://aashirshaikh07.github.io/event-driven-ecommerce-architecture/) · [Explore the architecture and storefront preview](https://github.com/Aashirshaikh07/event-driven-ecommerce-architecture)
